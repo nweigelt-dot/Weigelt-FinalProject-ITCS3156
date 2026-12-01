@@ -3,7 +3,7 @@
 A machine learning project that predicts appliance energy consumption
 Appliances, measured in watt-hours, Wh) on the UCI Appliances Energy Prediction dataset using Ridge Regression and Random Forest Regressor, evaluated on an `80/20` chronological train/test split.
 
-#Dataset Overview
+## Dataset Overview
 - Dataset: UCI Appliances Energy Prediction (`data/energydata_complete.csv`)
 - Dimensions: `19,735` rows and `29` initial columns
 - Target (`Appliances` in Wh):
